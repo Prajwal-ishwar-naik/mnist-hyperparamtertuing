@@ -1,0 +1,10 @@
+tensorflow
+keras-tuner
+streamlit
+numpy
+matplotlib
+seaborn
+scikit-learn
+pandas
+streamlit-drawable-canvas
+tensorboard
